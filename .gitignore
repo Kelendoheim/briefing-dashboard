@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+dashboard/site/data/
+briefings/
+last-test-run.log
+.pytest_cache/
