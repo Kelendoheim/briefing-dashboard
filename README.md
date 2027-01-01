@@ -27,4 +27,4 @@ America/New_York; the dashboard is accessed over an SSH tunnel (local-only).
   (`GITHUB_TOKEN`/`GH_TOKEN`); Telegram delivery goes through the local
   `hermes` CLI, so no bot token lives in code.
 - This repo is a snapshot of the live workspace copy as of 2026-12-30; the
-  live deployment runs from `~/hermes-workspace/{scripts,dashboard}`.
+  live deployment runs from the operator's private workspace.
